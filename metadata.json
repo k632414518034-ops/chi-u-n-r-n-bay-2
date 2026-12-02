@@ -1,0 +1,6 @@
+{
+  "name": "Ánh Sáng Hóa Rắn — Chọn Số Ngẫu Nhiên",
+  "description": "Ứng dụng quay số và chọn tên ngẫu nhiên: mọi người đứng trên sân khấu trình diễn, khi ánh đèn sân khấu chiếu vào người được chọn sẽ biến thành con rắn trong 10 giây, hỗ trợ nhập danh sách đa định dạng và xuất kết quả ra Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
